@@ -331,5 +331,23 @@
     "supervisor": null,
     "slug": "masters-we-can-build-a-better-supervisor-this-week-at-macquarie-univ",
     "found_date": "2026-12-04"
+  },
+  {
+    "title": "PhD/RA/Master thesis on Multimoda LLM | Supervisor Connect",
+    "url": "https://supervisorconnect.it.monash.edu/projects/research/phdramaster-thesis-multimoda-llm",
+    "snippet": "We have several PhD, Research Assistant (RA) and master research thesis's opportunities available in areas such as Multimodal Large Language Models (MLLM)",
+    "university": "Monash",
+    "supervisor": null,
+    "slug": "masters-phd-ra-master-thesis-on-multimoda-llm-supervisor-connect",
+    "found_date": "2026-12-05"
+  },
+  {
+    "title": "Potential honours projects and supervisors",
+    "url": "https://www.monash.edu/science/schools/earth-atmosphere-environment/honours/projectsupervisors",
+    "snippet": "Honours\n               Coursework\n               Research Project\n               Beyond Third Year\n               Scholarships\n               How to Apply\n               Prizes\n\n           Masters\n               Coursework\n               Research\n               How to Apply\n\n    ",
+    "university": "Monash",
+    "supervisor": null,
+    "slug": "masters-potential-honours-projects-and-supervisors",
+    "found_date": "2026-12-05"
   }
 ]
