@@ -126,7 +126,7 @@ footer{padding:40px 0 28px;border-top:1px solid var(--line)}
   .breadcrumb-list li:last-child::after{display:none}
   .breadcrumb-list li:last-child span{color:var(--ink);font-weight:600}
 
-</style>
+@media(max-width:900px){table{display:block;max-width:100%;overflow-x:auto}.provider-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}</style>
 
 <style id="aa-nav-css">
 .aa-nav-links{display:flex;gap:4px;list-style:none;align-items:center;margin:0;padding:0}
@@ -317,7 +317,7 @@ footer{padding:40px 0 28px;border-top:1px solid var(--line)}
   <p style="font-size:16px;color:var(--ink-soft);max-width:760px;line-height:1.7;margin-bottom:20px">OSHC is not the same as Medicare. International students cannot access Australia's Medicare system (with very limited exceptions for students from countries with reciprocal health agreements). OSHC fills this gap by providing equivalent health coverage for the duration of your studies.</p>
   <p style="font-size:16px;color:var(--ink-soft);max-width:760px;line-height:1.7;margin-bottom:40px">There are four government-approved OSHC providers in Australia: Allianz Care, Bupa, Medibank, and NIB. All four meet the Australian Government's minimum standards for OSHC. The differences between them lie in price, GP network size, prescription medicine coverage, and digital services. Use the tool above to compare current prices and buy instantly — your certificate arrives within minutes of purchase.</p>
 
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px">
+  <div class="provider-cards" style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px">
     <div style="background:white;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center">
       <div style="width:44px;height:44px;background:#003781;border-radius:10px;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:16px;font-family:'Fraunces',serif">A</div>
       <div style="font-weight:700;font-size:14px;margin-bottom:4px">Allianz Care</div>
