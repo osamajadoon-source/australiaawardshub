@@ -1300,5 +1300,285 @@
     "title": "How to write a research proposal",
     "university": "Sydney",
     "category": "masters"
+  },
+  {
+    "slug": "masters-milestones-and-requirements-griffith-university",
+    "url": "https://intranet.secure.griffith.edu.au/research/griffith-graduate-research-school/milestones",
+    "title": "Milestones and requirements - Griffith University",
+    "university": "Griffith",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-discovery-projects",
+    "url": "https://sites.research.unimelb.edu.au/research-funding/arc/discovery-projects",
+    "title": "Discovery Projects",
+    "university": "Melbourne",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-honours-and-masters-project-supervisor-connect-monash-univer",
+    "url": "https://supervisorconnect.it.monash.edu/projects/honours?page=3",
+    "title": "Honours and Masters project | Supervisor Connect | Monash University",
+    "university": "Monash",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-master-of-project-management-rmit-university",
+    "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-project-management-mc210",
+    "title": "Master of Project Management - RMIT University",
+    "university": "RMIT",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-can-you-do-a-phd-without-a-master-s-degree-uni-of-qld",
+    "url": "https://study.uq.edu.au/stories/can-you-do-a-phd-without-masters",
+    "title": "Can you do a PhD without a master’s degree? – Uni of Qld",
+    "university": "UQ",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-master-of-social-work-research",
+    "url": "https://www.deakin.edu.au/course/master-social-work-research-international",
+    "title": "Master of Social Work (Research)",
+    "university": "Deakin",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-applied-research-project-fnce90081-the-university-of-melbour",
+    "url": "https://handbook.unimelb.edu.au/subjects/fnce90081",
+    "title": "Applied Research Project (FNCE90081) — The University of Melbourne Handbook",
+    "university": "Melbourne",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-graduate-research-university-of-technology-sydney",
+    "url": "https://www.uts.edu.au/research/graduate",
+    "title": "Graduate Research - University of Technology Sydney",
+    "university": "UTS",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-research-funding-res-hub",
+    "url": "https://reshub.uts.edu.au/research-funding",
+    "title": "Research Funding | RES Hub",
+    "university": "UTS",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-research-project-for-advanced-masters-anu",
+    "url": "https://programsandcourses.anu.edu.au/course/biol8701",
+    "title": "Research Project for Advanced Masters - ANU",
+    "university": "ANU",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-writing-research-proposals-current-students-unsw-sydney",
+    "url": "https://www.unsw.edu.au/student/managing-your-studies/academic-skills-support/toolkit/honours-postgraduate/proposal",
+    "title": "Writing research proposals | Current Students – UNSW Sydney",
+    "university": "UNSW",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-indigenous-phd-opportunities-monash-university",
+    "url": "https://www.monash.edu/research/Indigenous-Research-and-Stories-of-Impact/indigenous-phd-opportunities",
+    "title": "Indigenous PhD opportunities - Monash University",
+    "university": "Monash",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-research-experience-school-of-health-and-rehabilitation-scie",
+    "url": "https://shrs.uq.edu.au/research/research-experience",
+    "title": "Research experience - School of Health and Rehabilitation Sciences - University of Queensland",
+    "university": "UQ",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-forging-a-unique-study-path-to-save-the-environment",
+    "url": "https://stories.unimelb.edu.au/student-stories/forging-a-unique-study-path-to-save-the-environment",
+    "title": "Forging a unique study path to save the environment",
+    "university": "Melbourne",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-features-of-a-research-proposal-student-academic-success",
+    "url": "https://www.monash.edu/student-academic-success/excel-at-writing/how-to-write/research-proposal/features-of-a-research-proposal",
+    "title": "Features of a research proposal - Student Academic Success",
+    "university": "Monash",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-phd-mphil-and-higher-degree-research-the-australian-national",
+    "url": "https://cpas.anu.edu.au/study/doctor-philosophy-master-philosophy",
+    "title": "PhD, MPhil and Higher Degree Research | The Australian National Centre for the Public Awareness of Science",
+    "university": "ANU",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-potential-hdr-projects-list-law-school-university-of-queensl",
+    "url": "https://law.uq.edu.au/study/hdr/potential-projects",
+    "title": "Potential HDR projects list - Law School - University of Queensland",
+    "university": "UQ",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-we-can-build-a-better-supervisor-this-week-at-macquarie-univ",
+    "url": "https://thisweek.dev.survivor.mq.edu.au/thisweek/2019/04/01/we-can-build-a-better-supervisor",
+    "title": "We can build a better supervisor | This Week At Macquarie University",
+    "university": "Macquarie",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-potential-honours-projects-and-supervisors",
+    "url": "https://www.monash.edu/science/schools/earth-atmosphere-environment/honours/projectsupervisors",
+    "title": "Potential honours projects and supervisors",
+    "university": "Monash",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-master-of-science-mathematical-sciences-rmit-university",
+    "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/masters-by-research/master-of-science-mathematical-sciences-mr222",
+    "title": "Master of Science (Mathematical Sciences) - RMIT University",
+    "university": "RMIT",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-mres-assistance-scholarship",
+    "url": "https://www.abigail.diplock@adelaide.edu.au/content/dam/adelaideuniversity/documents/research/pdfs/MRes-Assistance-Scholarship-Application-Form.pdf",
+    "title": "MRes Assistance Scholarship",
+    "university": "Adelaide",
+    "category": "masters"
+  },
+  {
+    "slug": "masters-handbook-public-health-mres",
+    "url": "https://handbook.unsw.edu.au/research/programs/2025/2845",
+    "title": "Handbook - Public Health (MRes)",
+    "university": "UNSW",
+    "category": "masters"
+  },
+  {
+    "slug": "phd-a-fully-funded-phd-scholarship-is-available-with-associate",
+    "url": "https://research.qut.edu.au/ciic/2025/05/07/a-fully-funded-phd-scholarship-is-available-with-associate-professor-francesca-frentiu-closing-date-30-may-2025",
+    "title": "A fully funded PhD scholarship is available with Associate ...",
+    "university": "QUT",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-fully-funded-phd-positions-2x-on-mapping-the-world-understan",
+    "url": "https://research.qut.edu.au/qcr/2023/06/01/fully-funded-phd-positions-2x-on-mapping-the-world-understanding-the-environment-through-spatio-temporal-implicit-representations",
+    "title": "Fully Funded PhD Positions (2x) on Mapping the world: understanding the environment through spatio-temporal implicit representations - QUT Centre for Robotics",
+    "university": "QUT",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-phd-opportunity-evaluating-quality-improvement-in-the",
+    "url": "https://mspgh.unimelb.edu.au/news-and-events/2024/phd-opportunity-evaluating-quality-improvement-in-the-victorian-healthcare-system",
+    "title": "PhD Opportunity - Evaluating quality improvement in the ...",
+    "university": "Melbourne",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-phd-opportunity-challenging-and-adverse-effects-in-meditatio",
+    "url": "https://psychologicalsciences.unimelb.edu.au/CSC/research/study-with-us/phd-opportunity-adverse-effects-and-psychedelics",
+    "title": "PhD opportunity: Challenging and adverse effects in meditation and psychedelics",
+    "university": "Melbourne",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-available-phd-projects-flinders-university",
+    "url": "https://www.flinders.edu.au/medical-device-research-institute/research/sohn-hearts-minds-phd-scholarship",
+    "title": "Available PhD projects - Flinders University",
+    "university": "Flinders",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-phd-position-available-fire-and-invasive-plant-interactions",
+    "url": "https://hiddenvalewildlife.uq.edu.au/article/2023/02/phd-position-available-fire-and-invasive-plant-interactions",
+    "title": "PhD Position Available (Fire and Invasive Plant Interactions) - Hidden Vale Research Station - University of Queensland",
+    "university": "UQ",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-changes-to-candidature-students",
+    "url": "https://www.deakin.edu.au/students/research-support/manage-candidature/changes-to-candidature",
+    "title": "Changes to candidature | Students",
+    "university": "Deakin",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-apply-the-priestley-scholars-research-at-melbourne",
+    "url": "https://research.unimelb.edu.au/strengths/initiatives/international-training-groups/the-priestley-scholars/how-to-apply",
+    "title": "Apply | The Priestley Scholars | Research at Melbourne",
+    "university": "Melbourne",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-how-to-choose-a-phd-topic-the-university-of-queensland",
+    "url": "https://study.uq.edu.au/stories/how-to-decide-phd-topic",
+    "title": "How to choose a PhD topic – The University of Queensland",
+    "university": "UQ",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-ku-leuven-melbourne-call-for-joint-phd-projects",
+    "url": "https://sites.research.unimelb.edu.au/research-funding/researcher-development-schemes/ku-leuven-melbourne-call-for-joint-phd-projects",
+    "title": "KU Leuven – Melbourne Call for Joint PhD Projects",
+    "university": "Melbourne",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-call-for-phd-applications-social-media-and-public-communicat",
+    "url": "https://socialmedia.qut.edu.au/2015/04/09/call-for-phd-applications-social-media-and-public-communication",
+    "title": "Call for PhD Applications: Social Media and Public Communication – QUT Social Media Research Group",
+    "university": "QUT",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-phd-scholarship-available-in-development-of-polymer-inorgani",
+    "url": "https://polymer-chemistry.group.uq.edu.au/article/2023/03/phd-scholarship-available-development-polymer-inorganic-hybrid-materials-advanced-applications",
+    "title": "PhD Scholarship Available in Development of Polymer-Inorganic Hybrid Materials for Advanced Applications - Polymer Chemistry Group - University of Queensland",
+    "university": "UQ",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-before-you-apply-for-a-research-degree-at-uq",
+    "url": "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate/before-you-apply",
+    "title": "Before you apply for a research degree at UQ",
+    "university": "UQ",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-how-to-get-a-phd-scholarship-in-australia-the-uni-of-qld",
+    "url": "https://study.uq.edu.au/stories/how-get-phd-scholarship-australia",
+    "title": "How to get a PhD scholarship in Australia – The Uni of Qld",
+    "university": "UQ",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-apply-j-lich-university-of-melbourne-postgraduate-academy",
+    "url": "https://research.unimelb.edu.au/strengths/initiatives/international-training-groups/julich-university-of-melbourne-postgraduate-academy/how-to-apply",
+    "title": "Apply | Jülich-University of Melbourne Postgraduate Academy",
+    "university": "Melbourne",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-phd-supervision-requests-the-university-of-sydney",
+    "url": "https://www.sydney.edu.au/sydney-environment-institute/about-us/get-involved/phd-supervision-requests.html",
+    "title": "PhD supervision requests - The University of Sydney",
+    "university": "Sydney",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-funded-phd-position-in-forensic-transcription-expressions-of",
+    "url": "https://blogs.unimelb.edu.au/language-forensics/2023/08/09/funded-phd-position-in-forensic-transcription-expressions-of-interest",
+    "title": "Funded PhD position in Forensic Transcription – expressions of interest – Research Hub for Language in Forensic Evidence",
+    "university": "Melbourne",
+    "category": "phd"
+  },
+  {
+    "slug": "phd-myanmar-research-centre-workshop-for-phds-and-postgraduate-s",
+    "url": "https://asiapacific.anu.edu.au/event/myanmar-research-centre-workshop-phds-and-postgraduate-students",
+    "title": "Myanmar Research Centre workshop for PhDs and Postgraduate students | ANU College of Asia & the Pacific",
+    "university": "ANU",
+    "category": "phd"
   }
 ]

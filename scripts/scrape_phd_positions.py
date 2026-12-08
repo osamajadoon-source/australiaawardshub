@@ -67,6 +67,8 @@ PROJECT_SIGNAL_TERMS = [
 ]
 
 GENERIC_TITLE_PATTERNS = [
+    # added 2026-12 SEO audit: handbook/course/advice/event pages
+    "handbook", "milestones and requirements", "writing research proposals", "features of a research proposal", "how to choose a phd", "how to get a phd", "can you do a phd", "before you apply", "changes to candidature", "research funding", "discovery projects", "potential honours", "honours and masters", "forging a unique", "build a better supervisor", "research experience", "supervision requests", "master of ", "graduate research -", "mphil and higher degree", "potential hdr projects", "available phd projects", "apply |", "indigenous phd opportunities", "assistance scholarship", "workshop", "call for joint",
     "scholarships", "scholarship program", "how to apply for scholarships",
     "graduate research scholarships", "list of scholarships",
     "phd opportunities", "research opportunities", "project opportunities",
@@ -110,6 +112,8 @@ BARE_GENERIC_TITLES = {
 EXCLUDE_URL_PATTERNS = [
     "/privacy", "/accessibility", "/sitemap", "/search?", "/login",
     "/news/", "/events/",
+    # added 2026-12 SEO audit: course/handbook/story/funding pages, mangled urls
+    "handbook.", "/handbook/", "programsandcourses.", "/stories/", "/student-stories", "intranet.", "reshub.", "/research-funding", "/admissions/", "thisweek", "/study-with-us/", "/course/", "/student/managing", "/students/research-support", "@",
 ]
 
 DAILY_POST_COUNT = 4
@@ -166,7 +170,12 @@ def university_label(url):
     return "Australian University"
 
 
+STALE_URL_RE = re.compile(r"/(20[01]\d|202[0-5])/")  # dated path <= 2025 = likely expired
+
+
 def is_excluded(url):
+    if STALE_URL_RE.search(url):
+        return True
     return any(pattern in url for pattern in EXCLUDE_URL_PATTERNS)
 
 
@@ -319,6 +328,7 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
   <title>{title} | PhD Position — Australia Awards Hub</title>
   <meta name="description" content="{meta_description}" />
   <link rel="canonical" href="https://australiaawardshub.com/{slug}" />
+  <meta name="robots" content="noindex, follow" />
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -439,8 +449,8 @@ def render_position_page(entry):
         f"View details and apply via the official university listing."
     )[:300]
     intro_sentence = html.escape(
-        f"A PhD research position at {entry['university']}, currently open to applicants. "
-        f"See the official listing for full eligibility, funding, and application details."
+        f"A PhD research position at {entry['university']}, as listed on the university's website. "
+        f"Availability, closing dates and funding can change, so check the official listing before applying."
     )
 
     return POSITION_PAGE_TEMPLATE.format(
