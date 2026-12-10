@@ -44,6 +44,7 @@ jobs:
             data/masters-positions.json
             masters-research-positions.html
             masters-*.html
+            sitemap.xml
 
       - name: Auto-merge the Pull Request
         if: steps.cpr.outputs.pull-request-number
