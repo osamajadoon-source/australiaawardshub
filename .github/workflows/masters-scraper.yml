@@ -61,7 +61,7 @@ jobs:
           username: ${{ secrets.MAIL_USERNAME }}
           password: ${{ secrets.MAIL_PASSWORD }}
           subject: "${{ steps.scrape.outputs.new_count }} new Masters position(s) added to Australia Awards Hub"
-          to: osamajadoon@gmail.com
+          to: ${{ secrets.MAIL_TO || secrets.MAIL_USERNAME }}
           from: Australia Awards Hub Bot <${{ secrets.MAIL_USERNAME }}>
           body: |
             ${{ steps.scrape.outputs.new_count }} new Masters research position(s) were found and published today:
