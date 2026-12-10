@@ -7,6 +7,12 @@ on:
     - cron: '0 21 * * *'
   workflow_dispatch: {}
 
+# Both finders rewrite listing pages and sitemap.xml, so never run two at
+# once (a second run would open a PR that conflicts with the first).
+concurrency:
+  group: daily-listings
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pull-requests: write
