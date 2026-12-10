@@ -47,6 +47,39 @@ UNI_DOMAINS = [
     "monash.edu", "uq.edu.au", "adelaide.edu.au", "uwa.edu.au",
     "qut.edu.au", "rmit.edu.au", "uts.edu.au", "mq.edu.au",
     "griffith.edu.au", "deakin.edu.au", "curtin.edu.au", "flinders.edu.au",
+    # added 2026-12 audit: every Australian university + major research institutes
+    "unisq.edu.au",
+    "adelaideuni.edu.au",
+    "unisa.edu.au",
+    "latrobe.edu.au",
+    "newcastle.edu.au",
+    "uow.edu.au",
+    "jcu.edu.au",
+    "utas.edu.au",
+    "westernsydney.edu.au",
+    "swinburne.edu.au",
+    "vu.edu.au",
+    "ecu.edu.au",
+    "murdoch.edu.au",
+    "scu.edu.au",
+    "une.edu.au",
+    "csu.edu.au",
+    "federation.edu.au",
+    "usc.edu.au",
+    "cqu.edu.au",
+    "cdu.edu.au",
+    "canberra.edu.au",
+    "acu.edu.au",
+    "bond.edu.au",
+    "notredame.edu.au",
+    "csiro.au",
+    "wehi.edu.au",
+    "qimrb.edu.au",
+    "garvan.org.au",
+    "florey.edu.au",
+    "baker.edu.au",
+    "mcri.edu.au",
+    "burnet.edu.au",
 ]
 
 SEARCH_QUERIES = [
@@ -119,13 +152,14 @@ EXCLUDE_URL_PATTERNS = [
 DAILY_POST_COUNT = 4
 
 
-def tavily_search(query, api_key, max_results=10):
+def tavily_search(query, api_key, max_results=20):
     payload = {
         "query": query,
         "search_depth": "basic",
         "max_results": max_results,
         "include_domains": UNI_DOMAINS,
-        "days": 14,
+        # "days" only works for topic=news; time_range works for general search
+        "time_range": "month",
     }
     req = urllib.request.Request(
         "https://api.tavily.com/search",
@@ -163,6 +197,7 @@ def university_label(url):
         "uts.edu.au": "UTS", "mq.edu.au": "Macquarie",
         "griffith.edu.au": "Griffith", "deakin.edu.au": "Deakin",
         "curtin.edu.au": "Curtin", "flinders.edu.au": "Flinders",
+        "unisq.edu.au": "UniSQ", "adelaideuni.edu.au": "Adelaide University", "unisa.edu.au": "UniSA", "latrobe.edu.au": "La Trobe", "newcastle.edu.au": "Newcastle", "uow.edu.au": "Wollongong", "jcu.edu.au": "JCU", "utas.edu.au": "UTAS", "westernsydney.edu.au": "Western Sydney", "swinburne.edu.au": "Swinburne", "vu.edu.au": "Victoria University", "ecu.edu.au": "ECU", "murdoch.edu.au": "Murdoch", "scu.edu.au": "Southern Cross", "une.edu.au": "UNE", "csu.edu.au": "Charles Sturt", "federation.edu.au": "Federation", "usc.edu.au": "UniSC", "cqu.edu.au": "CQUniversity", "cdu.edu.au": "CDU", "canberra.edu.au": "Canberra", "acu.edu.au": "ACU", "bond.edu.au": "Bond", "notredame.edu.au": "Notre Dame", "csiro.au": "CSIRO", "wehi.edu.au": "WEHI", "qimrb.edu.au": "QIMR Berghofer", "garvan.org.au": "Garvan", "florey.edu.au": "Florey", "baker.edu.au": "Baker Institute", "mcri.edu.au": "MCRI", "burnet.edu.au": "Burnet",
     }
     for domain, label in labels.items():
         if domain in url:
