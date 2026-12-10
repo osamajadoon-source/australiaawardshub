@@ -118,6 +118,14 @@
   .footer-marketing{font-size:14px;color:var(--ink-soft);margin:0 0 20px}
   .footer-marketing a{color:var(--terracotta);font-weight:600;text-decoration:none}
   .footer-marketing a:hover{text-decoration:underline}
+  .mk-title{font-weight:600;color:var(--ink);margin:0 0 10px}
+  .mk-form{display:flex;flex-wrap:wrap;gap:8px;max-width:820px}
+  .mk-form input{flex:1 1 180px;padding:9px 12px;border:1px solid var(--cream-2);border-radius:8px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+  .mk-form input#mkMsg{flex:2 1 260px}
+  .mk-form button{padding:9px 20px;border:0;border-radius:999px;background:var(--terracotta);color:#fff;font-weight:600;font-size:14px;cursor:pointer}
+  .mk-form button:hover{background:var(--terracotta-deep)}
+  .mk-status{font-size:13px;margin:8px 0 0;min-height:1em}
+  .mk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
   @media(max-width:900px){
     .contact-grid{grid-template-columns:1fr;gap:40px}
@@ -465,7 +473,19 @@
 
 <footer>
   <div class="container">
-    <p class="footer-marketing">Marketing and partnership enquiries: <a href="mailto:osamajadoon@gmail.com">osamajadoon@gmail.com</a></p>
+    <div class="footer-marketing">
+      <p class="mk-title">Marketing and partnership enquiries</p>
+      <form id="mkForm" class="mk-form" action="https://formspree.io/f/xqenzgyg" method="POST">
+        <input type="hidden" name="_subject" value="Marketing / partnership enquiry - Australia Awards Hub" />
+        <input type="hidden" name="enquiry_type" value="Marketing / partnership" />
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
+        <label class="mk-sr" for="mkName">Name</label><input id="mkName" type="text" name="name" placeholder="Your name" required />
+        <label class="mk-sr" for="mkEmail">Email</label><input id="mkEmail" type="email" name="email" placeholder="Your email" required />
+        <label class="mk-sr" for="mkMsg">Message</label><input id="mkMsg" type="text" name="message" placeholder="Company / what you'd like to discuss" required />
+        <button type="submit">Send</button>
+      </form>
+      <p class="mk-status" id="mkStatus" role="status"></p>
+    </div>
     <div class="footer-bottom">
       <div>© 2026 Australia Awards Hub. Independent guide, not affiliated with the Australian Government.</div>
       <div><a href="/" style="color:var(--terracotta);text-decoration:none">← Back to home</a></div>
@@ -538,6 +558,13 @@
   i.onload=function(){i.style.pointerEvents='none';i.style.zIndex='99999';};window.addEventListener('message',function(e){if(e.data&&e.data.aahOpen!==undefined){i.style.pointerEvents=e.data.aahOpen?'all':'none';}});;
   document.body.appendChild(i);
 })();
+</script>
+<script>
+(function(){var f=document.getElementById('mkForm'),st=document.getElementById('mkStatus');if(!f)return;
+f.addEventListener('submit',async function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;st.textContent='Sending...';
+try{var r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+if(r.ok){f.reset();st.textContent='Thanks! Your message was sent. We will reply soon.';}else{st.textContent='Sorry, that did not send. Please try again.';}}
+catch(err){st.textContent='Sorry, that did not send. Please try again.';}b.disabled=false;});})();
 </script>
 </body>
 </html>

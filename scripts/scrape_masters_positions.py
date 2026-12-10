@@ -39,6 +39,9 @@ import re
 import sys
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import listing_enrich as le  # noqa: E402
+
 DATA_FILE = "data/masters-positions.json"
 HUB_HTML = "masters-research-positions.html"
 
@@ -157,6 +160,7 @@ def tavily_search(query, api_key, max_results=20):
         "search_depth": "basic",
         "max_results": max_results,
         "include_domains": UNI_DOMAINS,
+        "include_raw_content": True,
         # "days" only works for topic=news; time_range works for general search
         "time_range": "month",
     }
@@ -350,6 +354,7 @@ def pick_new_candidates(posted_urls, posted_title_keys, existing_slugs, api_key,
                 "supervisor": extract_supervisor(content),
                 "slug": slug,
                 "found_date": datetime.date.today().isoformat(),
+                "_raw": item.get("raw_content") or content,
             })
     return found
 
@@ -362,7 +367,8 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
   <title>{title} | Masters Research Position — Australia Awards Hub</title>
   <meta name="description" content="{meta_description}" />
   <link rel="canonical" href="https://australiaawardshub.com/{slug}" />
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="{robots}" />
+  {jsonld}
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -404,6 +410,7 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
     .sidebar-apply {{ display: block; background: var(--dark); color: var(--white); text-align: center; padding: 0.7rem 1rem; border-radius: 50px; text-decoration: none; font-size: 0.88rem; font-weight: 500; margin-top: 1rem; }}
     footer {{ background: var(--dark); color: rgba(255,255,255,0.7); text-align: center; padding: 1.5rem 2rem; font-size: 0.83rem; }}
     footer a {{ color: rgba(255,255,255,0.7); text-decoration: none; margin: 0 0.5rem; }}
+{extra_css}
     @media (max-width: 768px) {{ .hero-stats {{ grid-template-columns: repeat(2, 1fr); }} .page-body {{ grid-template-columns: 1fr; }} aside {{ position: static; }} }}
   </style>
   <meta property="og:title" content="{title} | Masters Research Position" />
@@ -431,7 +438,7 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
     <div class="hero-stats">
       <div class="stat"><div class="stat-label">University</div><div class="stat-value">{university}</div></div>
       <div class="stat"><div class="stat-label">Supervisor</div><div class="stat-value">{supervisor_display}</div></div>
-      <div class="stat"><div class="stat-label">Status</div><div class="stat-value">Listed {found_date}</div></div>
+      <div class="stat"><div class="stat-label">Status</div><div class="stat-value">{status}</div></div>
     </div>
     <a href="{source_url}" target="_blank" rel="noopener noreferrer nofollow" class="btn-primary">View official listing &rarr;</a>
   </div>
@@ -439,11 +446,7 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
 
 <div class="page-body">
   <article>
-    <h2>About this position</h2>
-    <p>This Masters research position is offered by {university}, sourced from the university's own listings. For the full project description, eligibility criteria, funding details, and how to apply, use the official link below or in the box on the right.</p>
-
-    <h2>How to apply</h2>
-    <p>Applications for this position are handled directly by {university} — not by Australia Awards Hub. Visit the official listing to see the current application process, required documents, and closing date.</p>
+    {article}
   </article>
 
   <aside>
@@ -452,6 +455,7 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
       <div class="detail-row"><span class="detail-label">University</span><span class="detail-value">{university}</span></div>
       <div class="detail-row"><span class="detail-label">Supervisor</span><span class="detail-value">{supervisor_display}</span></div>
       <div class="detail-row"><span class="detail-label">Listed</span><span class="detail-value">{found_date}</span></div>
+{details}
       <a href="{source_url}" target="_blank" rel="noopener noreferrer nofollow" class="sidebar-apply">View official listing &rarr;</a>
     </div>
     <div class="sidebar-card">
@@ -471,39 +475,43 @@ POSITION_PAGE_TEMPLATE = '''<!DOCTYPE html>
 '''
 
 
-def render_position_page(entry):
+def render_position_page(entry, all_entries=()):
     title = html.escape(entry["title"])
     university = html.escape(entry["university"])
     supervisor_display = html.escape(entry["supervisor"]) if entry.get("supervisor") else "See official listing"
     source_url = html.escape(entry["url"], quote=True)
-    slug = entry["slug"]
-    found_date = entry["found_date"]
-    meta_description = html.escape(
-        f"{entry['title']} — a Masters research position at {entry['university']}. "
-        f"View details and apply via the official university listing."
-    )[:300]
-    intro_sentence = html.escape(
-        f"A Masters-by-research position at {entry['university']}, as listed on the university's website. "
-        f"Availability, closing dates and funding can change, so check the official listing before applying."
-    )
-
+    if le.is_closed(entry):
+        status = "Closed"
+    elif entry.get("closing_date"):
+        status = "Closes " + le.fmt_date(entry["closing_date"])
+    else:
+        status = "Listed " + entry["found_date"]
+    intro = ("Closing date, stipend and eligibility below are taken from the official listing; "
+             "check the university page before applying, as details can change.")
     return POSITION_PAGE_TEMPLATE.format(
         title=title,
         university=university,
         supervisor_display=supervisor_display,
         source_url=source_url,
-        slug=slug,
-        found_date=found_date,
-        meta_description=meta_description,
-        intro_sentence=intro_sentence,
+        slug=entry["slug"],
+        found_date=entry["found_date"],
+        status=html.escape(status),
+        meta_description=html.escape(le.meta_description(entry, "masters")),
+        intro_sentence=html.escape(intro),
+        robots=le.robots_meta(entry),
+        jsonld=le.jsonld(entry, "masters"),
+        extra_css=le.EXTRA_CSS.replace("{{", "{").replace("}}", "}"),
+        article=le.article_html(entry, "masters", list(all_entries)),
+        details=le.details_rows(entry),
     )
 
 
-def write_position_pages(entries):
+def write_position_pages(entries, all_entries=None):
+    all_entries = list(all_entries if all_entries is not None else entries)
     for entry in entries:
         path = f"{entry['slug']}.html"
         with open(path, "w", encoding="utf-8") as f:
-            f.write(render_position_page(entry))
+            f.write(render_position_page(entry, all_entries))
 
 
 HUB_TEMPLATE = '''<!DOCTYPE html>
@@ -631,6 +639,25 @@ def write_github_output(new_count, candidates):
         f.write("PHD_EOF\n")
 
 
+BACKFILL_PER_RUN = int(os.environ.get("BACKFILL_PER_RUN", "20"))
+
+
+def backfill(entries, api_key):
+    """Fetch official page text for older listings that have no details yet
+    (Tavily /extract, up to BACKFILL_PER_RUN per run) so they can be enriched."""
+    todo = [e for e in entries if not e.get("enriched")][:BACKFILL_PER_RUN]
+    if not todo:
+        return
+    try:
+        pages = le.tavily_extract([e["url"] for e in todo], api_key)
+    except Exception as e:  # network/API problems must not break the daily run
+        print(f"Backfill extract failed: {e}", file=sys.stderr)
+        return
+    for e in todo:
+        page = pages.get(e["url"])
+        le.enrich(e, page or e.get("snippet", ""), from_page=bool(page))
+
+
 def main():
     api_key = os.environ.get("TAVILY_API_KEY")
     if not api_key:
@@ -646,14 +673,26 @@ def main():
 
     candidates = pick_new_candidates(posted_urls, posted_title_keys, existing_slugs, api_key, count=DAILY_POST_COUNT)
     if not candidates:
-        print("No new candidates found today — nothing to commit.")
+        print("No new candidates found today.")
+        # Still refresh existing pages: backfill details, expire closed ones.
+        backfill(posted, api_key)
+        save_posted(posted)
+        write_position_pages(posted)
+        le.update_sitemap(posted, "masters")
+        update_hub(posted)
         write_github_output(0, [])
         return
 
-    write_position_pages(candidates)
+    for c in candidates:
+        raw = c.pop("_raw", "") or ""
+        le.enrich(c, raw, from_page=len(raw) > len(c.get("snippet", "")) + 200)
 
     posted.extend(candidates)
+    backfill(posted, api_key)
     save_posted(posted)
+    write_position_pages(posted)
+    indexed = le.update_sitemap(posted, "masters")
+    print(f"{indexed} listing page(s) are indexable and in sitemap.xml")
     update_hub(posted)
 
     write_github_output(len(candidates), candidates)
