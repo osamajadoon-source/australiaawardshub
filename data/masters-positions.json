@@ -6,7 +6,14 @@
     "university": "UQ",
     "supervisor": null,
     "slug": "masters-membrane-and-interface-engineering-for-high-performance",
-    "found_date": "2026-07-24"
+    "found_date": "2026-07-24",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Engineering",
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
   },
   {
     "title": "Deciphering known and unknown chemical drivers of antimicrobial resistance in environmental mixtures - Study - The University of Queensland",
@@ -15,7 +22,14 @@
     "university": "UQ",
     "supervisor": null,
     "slug": "masters-deciphering-known-and-unknown-chemical-drivers-of-antimicrob",
-    "found_date": "2026-07-24"
+    "found_date": "2026-07-24",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Health & Medicine",
+    "excerpt": "You're viewing this site as a domestic an international student. You're a domestic student if you are: . You're an international student if you are: . Deciphering known and unknown chemical drivers of antimicrobial resistance in environmental mixtures. This project is",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
   },
   {
     "title": "EIIF: MQ-Nourish co-funded MRes Y2 scholarship - Macquarie University",
@@ -24,52 +38,94 @@
     "university": "Macquarie",
     "supervisor": null,
     "slug": "masters-eiif-mq-nourish-co-funded-mres-y2-scholarship-macquarie-univ",
-    "found_date": "2026-07-27"
+    "found_date": "2026-07-27",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Agriculture & Food",
+    "excerpt": "Contract arranged through GRA Scholarships team - already signed by MQ and Nourish, attached to this record. MQ half of scholarship approved in Service Now (attached to this record) as part of overarching NSW Govt EIIF grant (ID 226312289). Research project funding from School of Natural Sciences (MRes student budget) - signed off as part of the NSW Govt EIIF…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "QUT  - Generative AI and academic research (MPhil Scholarship)",
     "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/generative-ai-and-academic-research-phd-scholarship",
     "snippet": "Title: QUT  - Generative AI and academic research (MPhil Scholarship)\n## Scholarship details. To be eligible for this scholarship you must:. * have a strong interest in undertaking a 2-year research project on generative AI and academic research. * develop a research proposal tha",
     "university": "QUT",
-    "supervisor": null,
+    "supervisor": "Dr Kevin Witzenberger",
     "slug": "masters-qut-generative-ai-and-academic-research-mphil-scholarship",
-    "found_date": "2026-08-03"
+    "found_date": "2026-08-03",
+    "closing_date": null,
+    "stipend": "AUD 37,010 per year",
+    "field": "Computing & AI",
+    "excerpt": "- a stipend of $37,010 per annum for a maximum duration of 1.75 years while undertaking a QUT MPhil. The duration includes an extension of up to 3 months if approved for your candidature. This is the full-time, tax exempt rate which will index annually - a tuition fee offset/sponsorship, covering the cost of your tuition fees for the first…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "CRADLE Blog: Apply for a Deakin-Coventry Cotutelle Scholarship Now!",
     "url": "https://blogs.deakin.edu.au/cradle/apply-for-a-deakin-coventry-cotutelle-scholarship-now",
     "snippet": ".\n\n# Apply for a Deakin-Coventry Cotutelle Scholarship Now!\n\n## Feedback and underperformance in higher education\n\n## Submit your EOI by 5pm Monday 29 April 2024\n\n|  |  |\n --- |\n| Deakin Project Supervisor | Professor David Boud |\n| Additional Supervision | Dr Sian Alsop (Coventr",
     "university": "Deakin",
-    "supervisor": null,
+    "supervisor": "Professor David Boud",
     "slug": "masters-cradle-blog-apply-for-a-deakin-coventry-cotutelle-scholarshi",
-    "found_date": "2026-08-10"
+    "found_date": "2026-08-10",
+    "closing_date": "2024-04-29",
+    "stipend": "AUD 34,400 per year",
+    "field": "Social Sciences & Humanities",
+    "excerpt": "The successful PhD Student will be awarded a scholarship from Deakin University with the supervision team being drawn from Deakin University and Coventry University. The PhD Student will graduate with two testamurs, one from Deakin University and one from Coventry University, each of which recognises that the program was carried out as part of a jointly supervised doctoral program. The…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "Masters by Research Scholarship x 2 for the Social Licence Project - Solving Plastic Waste CRC - RMIT University",
     "url": "https://www.rmit.edu.au/scholarships/research/masters-by-research-scholarship-2-for-the-social-licence-project",
     "snippet": "Engineering (Most disciplines considered relevant)\n Urban or environmental planning and management\n Social science, environmental psychology, behavioural sciences\n Management and operations research (e.g. logistics, stock-and-flow modelling, etc.)\n Systems modelling expertise (An",
     "university": "RMIT",
-    "supervisor": null,
+    "supervisor": "Professor Usha Iyer-Raniga",
     "slug": "masters-masters-by-research-scholarship-x-2-for-the-social-licence-p",
-    "found_date": "2026-08-10"
+    "found_date": "2026-08-10",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Social Sciences & Humanities",
+    "excerpt": "The Solving Plastic Waste CRC includes a project on: Understanding social usage, attitudes, drivers and barriers across the value chain which influences the adoption of compostable alternatives as a substitute to flexible plastic packaging. This program is open to Australian citizens and permanent residents only. Applicants should meet RMIT University HDR admission requirements as well as the scholarship admission criteria…",
+    "eligibility": "domestic",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "QUT  - Computational Single-Atom Catalysts (MPhil or PhD Scholarship)",
     "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/computational-single-atom-catalysts-mphil-or-phd-scholarship",
     "snippet": "If supported to apply, you will then submit an Expression of Interest (EOI) following the advice at How to apply for a research degree.\n\nIn your EOI, nominate Associate Professor Ting Liao as your proposed principal supervisor, and copy the link to this scholarship into question ",
     "university": "QUT",
-    "supervisor": null,
+    "supervisor": "Associate Professor Ting Liao",
     "slug": "masters-qut-computational-single-atom-catalysts-mphil-or-phd-scholar",
-    "found_date": "2026-09-03"
+    "found_date": "2026-09-03",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Computing & AI",
+    "excerpt": "If supported to apply, you will then submit an Expression of Interest (EOI) following the advice at How to apply for a research degree. In your EOI, nominate Associate Professor Ting Liao as your proposed principal supervisor, and copy the link to this scholarship into question",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
   },
   {
     "title": "Unsteady turbulence dynamics in pulsatile pipe flow - Study - The University of Queensland",
     "url": "https://study.uq.edu.au/study-options/phd-mphil-professional-doctorate/projects/unsteady-turbulence-dynamics-pulsatile-pipe-flow",
     "snippet": "## How to apply\n\nThis project requires candidates to commence no later than Research Quarter 2, 2027. You can start in an earlier research quarter.\n\nYou must submit an expression of interest (EOI) by the closing date for the research quarter (RQ) you want to start in:\n\n RQ 1 (Jan",
     "university": "UQ",
-    "supervisor": null,
+    "supervisor": "Dr Navid Freidoonimehr",
     "slug": "masters-unsteady-turbulence-dynamics-in-pulsatile-pipe-flow-study-th",
-    "found_date": "2026-09-15"
+    "found_date": "2026-09-15",
+    "closing_date": null,
+    "stipend": "AUD 39,220 per year",
+    "field": "Engineering",
+    "excerpt": "Pipelines almost always operate in turbulence, yet many real systems are unsteady: pumps, valves, and operating schedules introduce repeated acceleration and deceleration. Turbulence does not respond instantaneously, its structures “lag” and reorganise across a cycle. You will focus on the physics of turbulent pulsatile pipe flow , aiming to uncover how and why turbulence changes during acceleration, deceleration, and constant-flow…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "Project 89 | Scholarship | Macquarie University",
@@ -78,7 +134,14 @@
     "university": "Macquarie",
     "supervisor": null,
     "slug": "masters-project-89-scholarship-macquarie-university",
-    "found_date": "2026-09-21"
+    "found_date": "2026-09-21",
+    "closing_date": null,
+    "stipend": "AUD 40,900 per year",
+    "field": "Social Sciences & Humanities",
+    "excerpt": "The Project 89 scholarship is a co-funded scholarship designed to support high-achieving Vietnamese students wishing to undertake graduate research at Macquarie University. If you are an international student from Vietnam applying for a PhD or MRes at Macquarie University, you may be eligible for this Macquarie University and Vietnamese Government co-funded scholarship. - Arts and social sciences, business, education, engineering,…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "the collection and use of employee data by organisations (MPhil ...",
@@ -87,7 +150,14 @@
     "university": "QUT",
     "supervisor": null,
     "slug": "masters-the-collection-and-use-of-employee-data-by-organisations-mph",
-    "found_date": "2026-09-24"
+    "found_date": "2026-09-24",
+    "closing_date": "2024-05-31",
+    "stipend": "AUD 33,637 per year",
+    "field": "Business & Economics",
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
   },
   {
     "title": "Value-added sustainable manufacturing of composite bipolar plates ...",
@@ -96,16 +166,30 @@
     "university": "UQ",
     "supervisor": null,
     "slug": "masters-value-added-sustainable-manufacturing-of-composite-bipolar-p",
-    "found_date": "2026-09-24"
+    "found_date": "2026-09-24",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Engineering",
+    "excerpt": "This project aims to develop composite bipolar plates for redox flow batteries, a critical component in renewable energy storage systems. The research will explore sustainable, cost-effective materials such as biomass carbon and recycled plastics and new manufacturing methods to enhance battery performance and durability. The project will help reduce Australia’s reliance on imports and promote local value-added manufacturing. It also…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "PhD positions: Clean Energy Futures 1. About the project",
     "url": "https://www.designnext.unsw.edu.au/sites/default/files/uploads/2021-07%20Energy%20Futures%20-%20PhD%20Position%20description.pdf",
     "snippet": "orientation or age. However, this position is limited to Australian citizens or those in possession of a PR visa. • Bachelors or Masters degree in a related field, or to be completed in 2021; Page 2 • Meet requirements for PhD admission and scholarship eligibility (typically 1st ",
     "university": "UNSW",
-    "supervisor": null,
+    "supervisor": "Dr Doménique",
     "slug": "masters-phd-positions-clean-energy-futures-1-about-the-project",
-    "found_date": "2026-09-25"
+    "found_date": "2026-09-25",
+    "closing_date": "2021-08-27",
+    "stipend": null,
+    "field": "Environment & Climate",
+    "excerpt": "CRICOS Provider Code 00098G PhD positions: Clean Energy Futures 1. About the project UNSW Design Next is hiring two PhD candidates to work on the challenging topic of energy futures. Australia and many other countries around the world are on the cusp of a major energy transition as renewable sources of energy begin to outcompete traditional generators. This has far-reaching…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "Masters by Research in computational materials discovery - RMIT University",
@@ -114,16 +198,30 @@
     "university": "RMIT",
     "supervisor": null,
     "slug": "masters-masters-by-research-in-computational-materials-discovery-rmi",
-    "found_date": "2026-10-03"
+    "found_date": "2026-10-03",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Engineering",
+    "excerpt": "The project focuses on modelling two-dimensional (2D) metal oxides using quantum simulation tools to investigate their electronic and dielectric properties. It is suited to applicants with a background in materials science, physics, engineering, or computer science who are interested in applying computational methods to real-world materials challenges. RMIT University acknowledges the people of the Woi wurrung and Boon wurrung language…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "CRADLE Blog: Apply for a 2026 PhD Scholarship Now!",
     "url": "https://blogs.deakin.edu.au/cradle/apply-for-a-2026-phd-scholarship-now",
     "snippet": "### Benefits\n\n### Eligibility Criteria\n\n### How to Apply\n\nIf you are interested in studying with CRADLE, you must apply via ResearchPoint.\n\nThis requires the development of an original research proposal, which should be aligned with CRADLE’s research themes.\n\nPrior to submitting ",
     "university": "Deakin",
-    "supervisor": null,
+    "supervisor": "Professor David Boud",
     "slug": "masters-cradle-blog-apply-for-a-2026-phd-scholarship-now",
-    "found_date": "2026-10-12"
+    "found_date": "2026-10-12",
+    "closing_date": null,
+    "stipend": "AUD 35,550 per year",
+    "field": "Social Sciences & Humanities",
+    "excerpt": "PhD Scholarships are available annually for projects that align with CRADLE’s research themes and our current programs of research. If you’re a domestic or international student specifically interested in the areas of assessment and/or digital learning, you can apply for a scholarship through the Faculty of Arts and Education to undertake your research with CRADLE. The successful applicant will work…",
+    "eligibility": "international",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "IM Masters Research Project | Adelaide University",
@@ -132,7 +230,14 @@
     "university": "Adelaide",
     "supervisor": null,
     "slug": "masters-im-masters-research-project-adelaide-university",
-    "found_date": "2026-10-28"
+    "found_date": "2026-10-28",
+    "closing_date": null,
+    "stipend": null,
+    "field": null,
+    "excerpt": "The aim of this course is to plan and execute a project in a discipline specific area using evidenced based practice that is professionally focused working with an academic supervisor. Students undertake a major research project with an academic supervisor. The project will be aimed at solving a practical or theoretical problem and will be reported as a research paper.",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "Multi-physics modelling of bearingless pumps - Study - The University of Queensland",
@@ -141,25 +246,46 @@
     "university": "UQ",
     "supervisor": null,
     "slug": "masters-multi-physics-modelling-of-bearingless-pumps-study-the-unive",
-    "found_date": "2026-10-30"
+    "found_date": "2026-10-30",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Engineering",
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
   },
   {
     "title": "Sleep, exercise and cognitive performance: evidence from wearables and online chess - Study - The University of Queensland",
     "url": "https://study.uq.edu.au/study-options/phd-mphil-professional-doctorate/projects/sleep-exercise-and-cognitive-performance-evidence-wearables-and-online-chess",
     "snippet": "You must submit an expression of interest (EOI) by the closing date for the research quarter (RQ) you want to start in:\n\n### Before you apply\n\n1. Check your eligibility for the Doctor of Philosophy (PhD).\n2. Prepare your documentation.\n3. If you have any questions about whether t",
     "university": "UQ",
-    "supervisor": null,
+    "supervisor": "Associate Professor David Smerdon",
     "slug": "masters-sleep-exercise-and-cognitive-performance-evidence-from-weara",
-    "found_date": "2026-11-22"
+    "found_date": "2026-11-22",
+    "closing_date": null,
+    "stipend": "AUD 39,220 per year",
+    "field": "Health & Medicine",
+    "excerpt": "How do sleep, exercise, diet and environmental conditions affect how people think and make decisions? This PhD project brings together behavioural science, data science, and behavioural and health economics to answer that question using real-world data. Applicants with quantitative research experience from outside economics are encouraged to apply. The project is part of Australian Research Council DECRA DE260100243, led by…",
+    "eligibility": "domestic",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "QUT - Mathematical and numerical models of piezoelectric wave energy converters (MPhil or PhD scholarship)",
     "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/mathematical-and-numerical-models-of-piezoelectric-wave-energy-converters",
     "snippet": "The candidate will be supervised by Dr Vivien Challis and Prof Scott McCue at Queensland University of Technology (QUT), and will engage in discussions with the broader project team, which includes mathematicians at The University of Newcastle and experimentalists overseas.\n\nThis",
     "university": "QUT",
-    "supervisor": null,
+    "supervisor": "Dr Vivien Challis",
     "slug": "masters-qut-mathematical-and-numerical-models-of-piezoelectric-wave",
-    "found_date": "2026-11-25"
+    "found_date": "2026-11-25",
+    "closing_date": "2024-09-30",
+    "stipend": "AUD 32,192 per year",
+    "field": "Environment & Climate",
+    "excerpt": "- You'll receive a stipend scholarship of $32,192 per annum for a maximum duration of 3 years while undertaking a QUT PhD (1.75 years for MPhil). This is the full-time, tax-exempt rate. - If you're a domestic student, you will receive an Australian Government Research Training Program (RTP) Fee Offset. - As the scholarship recipient, you will have the opportunity…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "Simon Anders Axelsen PhD scholarship at IMB: venoms to drugs: peptide analgesics for the treatment of severe chronic pain - Study - The University of Queensland",
@@ -168,7 +294,14 @@
     "university": "UQ",
     "supervisor": null,
     "slug": "masters-simon-anders-axelsen-phd-scholarship-at-imb-venoms-to-drugs",
-    "found_date": "2026-11-27"
+    "found_date": "2026-11-27",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Health & Medicine",
+    "excerpt": "Simon Anders Axelsen PhD scholarship at IMB: venoms to drugs: peptide analgesics for the treatment of severe chronic pain The Institute for Molecular Bioscience, IMB, is launching a new PhD scholarship funded through distributions from the Simon Anders Axelsen Memorial Fund. You will work within a world-class research environment with access to state-of-the-art facilities and collaborative networks across biomedical, clinical…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
   },
   {
     "title": "PhD/RA/Master thesis on Multimoda LLM | Supervisor Connect",
@@ -177,6 +310,77 @@
     "university": "Monash",
     "supervisor": null,
     "slug": "masters-phd-ra-master-thesis-on-multimoda-llm-supervisor-connect",
-    "found_date": "2026-12-05"
+    "found_date": "2026-12-05",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Computing & AI",
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
+  },
+  {
+    "title": "NEC4901 - Research Project | Victoria University",
+    "url": "https://www.vu.edu.au/courses/units/research-project-nec4901",
+    "snippet": "Title: NEC4901 - Research Project | Victoria University",
+    "university": "Victoria University",
+    "supervisor": null,
+    "slug": "masters-nec4901-research-project-victoria-university",
+    "found_date": "2026-12-10",
+    "closing_date": null,
+    "stipend": null,
+    "field": null,
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
+  },
+  {
+    "title": "Improving plant phenotyping accuracy via spatio-temporal 3D data analysis - Study - The University of Queensland",
+    "url": "https://study.uq.edu.au/study-options/phd-mphil-professional-doctorate/projects/improving-plant-phenotyping-accuracy-spatio-temporal-3d-data-analysis",
+    "snippet": "This project is closed.\n\n## Project summary\n\nProgram\n\nPhD\n\nLocation\n\nSt Lucia\n\nResearch area\n\nAgricultural, veterinary and food sciences [...] \n# How to apply\nYou must submit an expression of interest (EOI) by 15 November, 2026 15 November, 2026.\n### Before you apply\n1. Check you",
+    "university": "UQ",
+    "supervisor": "Associate Professor Mahsa Baktashmotlagh",
+    "slug": "masters-improving-plant-phenotyping-accuracy-via-spatio-temporal-3d",
+    "found_date": "2026-12-10",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Agriculture & Food",
+    "excerpt": "UQ co-invests in grains research including via a new initiative, Analytics for the Australian Grains Industry (AAGI), which involves researchers and students from the Schools of Agriculture and Food Sustainability, Maths and Physics, and Electronic Engineering and Computer Science as well as from QAAFI (Queensland Alliance for Agriculture and Food Innovation – co-funded by the Queensland Government). AAGI is a…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "page"
+  },
+  {
+    "title": "Forensic Archaeology - Bachelors of Human Movement and ...",
+    "url": "https://study.uq.edu.au/study-options/programs/bachelors-human-movement-and-nutrition-sciences-science-2532/forensic-archaeology-farchc2532",
+    "snippet": "PhD, MPhil and professional doctorate; PhD, MPhil and professional doctorate · Before you apply · Application dates · Submit your expression of interest",
+    "university": "UQ",
+    "supervisor": null,
+    "slug": "masters-forensic-archaeology-bachelors-of-human-movement-and",
+    "found_date": "2026-12-10",
+    "closing_date": null,
+    "stipend": null,
+    "field": null,
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
+  },
+  {
+    "title": "Undermining public services: the role of misinformation and ...",
+    "url": "https://study.uq.edu.au/study-options/phd-mphil-professional-doctorate/projects/undermining-public-services-role-misinformation-and-disinformation-advancing-privatisation-agendas",
+    "snippet": "You must submit an expression of interest (EOI) by 9 December, 2026. Before you apply Check your eligibility for the Doctor of Philosophy (PhD).",
+    "university": "UQ",
+    "supervisor": null,
+    "slug": "masters-undermining-public-services-the-role-of-misinformation-and",
+    "found_date": "2026-12-10",
+    "closing_date": null,
+    "stipend": null,
+    "field": null,
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-10",
+    "detail_source": "snippet"
   }
 ]
