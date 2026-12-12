@@ -644,9 +644,16 @@
     "url": "https://sites.flinders.edu.au/rise/phd-scholarship-opportunity",
     "snippet": "Establishing and Sustaining a Schoolwide Multi-Tiered System of Support Framework for Inclusive Education We are currently accepting applications for commencement in 2023 DESCRIPTION We are seeking candidates for a PhD scholarship for an industry funded research project focused o",
     "university": "Flinders",
-    "supervisor": null,
+    "supervisor": "Dr Julie McMillan",
     "slug": "phd-phd-scholarship-opportunity-research-in-inclusive-and-specia",
-    "found_date": "2026-12-08"
+    "found_date": "2026-12-08",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Social Sciences & Humanities",
+    "excerpt": "Sign in Home About Staff Contact Sign in Welcome! Log into your account your username your password Forgot your password? Password recovery Recover your password your email Search Sign in / Join Sign in Welcome! Log into your account your username your password Forgot your password? Get help Password recovery Recover your password your email A password will be e-mailed…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
+    "detail_source": "page"
   },
   {
     "title": "QUT - 'Janus' transition metal dichalcogenides: quest for novel properties (PhD scholarship)",
@@ -655,7 +662,14 @@
     "university": "QUT",
     "supervisor": null,
     "slug": "phd-qut-janus-transition-metal-dichalcogenides-quest-for-novel-p",
-    "found_date": "2026-12-09"
+    "found_date": "2026-12-09",
+    "closing_date": null,
+    "stipend": null,
+    "field": null,
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
+    "detail_source": "snippet"
   },
   {
     "title": "HDR Scholarship - Heritage and displacement",
@@ -664,7 +678,14 @@
     "university": "Deakin",
     "supervisor": null,
     "slug": "phd-hdr-scholarship-heritage-and-displacement",
-    "found_date": "2026-12-09"
+    "found_date": "2026-12-09",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Social Sciences & Humanities",
+    "excerpt": "Please email your CV (including details of previous study, grades, relevant work experience and skills, and any research publications); a cover letter (briefly addressing each of the crit",
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
+    "detail_source": "snippet"
   },
   {
     "title": "MDHS Pathways to Impact",
@@ -792,6 +813,70 @@
     "excerpt": "The overall aim of this PhD project is to investigate how microalgal and cyanobacteria can be used to capture CO2 and produce novel building materials designed to store carbon in the built environment. The primary project focus is on the use of pigments from micralage and cyanobacteria that can be incorporated into biopolymers to create coloured materials for interior and…",
     "eligibility": "unknown",
     "enriched": "2026-12-11",
+    "detail_source": "page"
+  },
+  {
+    "title": "[PDF] MCRI 2026 PhD Projects",
+    "url": "https://www.mcri.edu.au/images/research/students/PhD_students/PhD-Student-projects-2026.pdf",
+    "snippet": "There is an opportunity for a PhD student to explore the impact of demographic characteristics (e.g., gender and age) on the accuracy of varied augmented screening approaches for ADHD. A three-year stipend is available for this project. The successful candidate will be supported ",
+    "university": "MCRI",
+    "supervisor": "Prof Melissa Wake",
+    "slug": "phd-pdf-mcri-2026-phd-projects",
+    "found_date": "2026-12-12",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Health & Medicine",
+    "excerpt": "MCRI 2026 PhD Projects 2026 PhD Project Booklet Contents Lab Based Projects ....................................................................................................... 1 Clinical Sciences ...................................................................................................... 1 One Size Does Not Fit All: Optimising Respiratory Support for the Smallest Neonates ........ 1 SPILLOVER! Exploring the Extrapulmonary Impact of Mechanical Ventilation in Preterm Infants ............................................................................................................................ 2 Mechanistic Insights Into CDKL5-Associated Epilepsy Using Resected Brain Tissue and Patient-Derived Neuronal Models ....................................................................................…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
+    "detail_source": "page"
+  },
+  {
+    "title": "PhD Scholarship: Digital Twins, AI and Future Energy Systems | UniSQ",
+    "url": "https://www.unisq.edu.au/scholarships/phd-scholarship-digital-twins-ai-future-energy-systems",
+    "snippet": "The PhD will form a central research position within a recently funded Queensland-Bavaria collaborative research project focused on developing, transferring and applying advanced Digital Twin and AI technologies for the renewable-energy transition.\n\nThe successful candidate will ",
+    "university": "UniSQ",
+    "supervisor": null,
+    "slug": "phd-phd-scholarship-digital-twins-ai-and-future-energy-systems-u",
+    "found_date": "2026-12-12",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Environment & Climate",
+    "excerpt": "Queensland-Bavaria Collaborative Research Project, University of Southern Queensland (UniSQ), Australia with Julius-Maximilians-Universität Würzburg, Chemnitz University of Technology and Queensland energy-industry partners This PhD offers a rare opportunity to join a funded Queensland-Bavaria research program and adapt an established European Digital Twin platform for real Queensland energy-system applications, supported by an experienced international team and industry engagement. The Artificial Intelligence Applications…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
+    "detail_source": "page"
+  },
+  {
+    "title": "International PhD Scholarship: Breast Cancer Outcomes and ... - ECU",
+    "url": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs",
+    "snippet": "This PhD project will examine how routinely collected clinical data can inform supportive care during breast cancer treatment transitions",
+    "university": "ECU",
+    "supervisor": null,
+    "slug": "phd-international-phd-scholarship-breast-cancer-outcomes-and-ecu",
+    "found_date": "2026-12-12",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Health & Medicine",
+    "excerpt": null,
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
+    "detail_source": "snippet"
+  },
+  {
+    "title": "PiLLARS Project, Australian Research Centre in Sex, Health and Society, Our work, La Trobe University",
+    "url": "https://www.latrobe.edu.au/arcshs/work/peer-lived-living-experience/pillars-project",
+    "snippet": "# PiLLARS Project\n## PiLLARS is a partnership of 18 organisations:\n### Another 10 organisations collaborating with the project include:\n- ACON\n- Harm Reduction Victoria\n- Northern Territory AIDS and Hepatitis Council\n- Peer Based Harm Reduction WA\n- Positive Life NSW\n- Queensland",
+    "university": "La Trobe",
+    "supervisor": null,
+    "slug": "phd-pillars-project-australian-research-centre-in-sex-health-and",
+    "found_date": "2026-12-12",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Health & Medicine",
+    "excerpt": "Meaningful involvement and leadership of people with peer lived and living experience (PLLE) of marginalisation can transform health and social services by embedding equity, improving service relevance, and fostering systemic change. Contemporary health policies and workforce development strategies prioritise PLLE programs and leadership, with escalating investment in the past five years. Yet, the required community and sector knowledge to strengthen…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-12",
     "detail_source": "page"
   }
 ]
