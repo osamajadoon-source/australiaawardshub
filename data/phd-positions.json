@@ -1326,5 +1326,37 @@
     "eligibility": "unknown",
     "enriched": "2026-12-18",
     "detail_source": "page"
+  },
+  {
+    "title": "Researcher Development Program, Research, Research Education and Development, La Trobe University",
+    "url": "https://www.latrobe.edu.au/research/research-education-and-development/Researcher-Development-Program",
+    "snippet": "# Researcher Development Program\n## 2026 Program\n### Key\nWednesday 2 DecemberWelcome to supervision at La TrobeREDSRegistration closed\n\nWednesday 2\n\nand\n\nThursday 3 December\n\nExcel for ResearchersDRAllExpression of interest\n\nWednesday 9 DecemberData Capture and Surveys in REDCapD",
+    "university": "La Trobe",
+    "supervisor": null,
+    "slug": "phd-researcher-development-program-research-research-education-a",
+    "found_date": "2026-12-19",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Social Sciences & Humanities",
+    "excerpt": "The Researcher Development Program is curated by the RED Team and brings together interactive workshops, seminars, and events to enhance the development of researchers across all disciplines at La Trobe. The Program includes development opportunities related to research skills, academic writing and publication, research communication, career planning, supervision, research funding, engagement and impact. We work with and incorporate offerings from…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-19",
+    "detail_source": "page"
+  },
+  {
+    "title": "ACFR Seminar Series: Sense-Think-Act with Factor Graphs - Robotics Research at Sydney University",
+    "url": "https://robotics.sydney.edu.au/acfr-seminar-series-sense-think-act-with-factor-graphs",
+    "snippet": "- PhD Research Projects at ACFR\n  - Open Positions\n- Software and datasets\nSearch\n\nThe University of Sydney  - Home\n- Home\n- What’s new\n  - Seminars\n  - Outcomes, Events, and Awards\n- Events\n- Our research\n  - Agricultural Robotics\n  - Forestry Robotics\n  - Intelligent Transporta",
+    "university": "Sydney",
+    "supervisor": "Professor Frank Dellaert",
+    "slug": "phd-acfr-seminar-series-sense-think-act-with-factor-graphs-robot",
+    "found_date": "2026-12-19",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Computing & AI",
+    "excerpt": "Factor graphs have proven highly effective in robot state estimation, especially in pose graph optimization (PGO), simultaneous localization and mapping (SLAM), and GPS-denied navigation. Less widely known is their utility as a general modeling tool for a variety of robotics problems, ranging from discrete planning and control to geometric algorithms for articulated robots. In this talk, I will give a…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-19",
+    "detail_source": "page"
   }
 ]
