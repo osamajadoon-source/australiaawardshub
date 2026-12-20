@@ -1358,5 +1358,21 @@
     "eligibility": "unknown",
     "enriched": "2026-12-19",
     "detail_source": "page"
+  },
+  {
+    "title": "ACFR Seminar Series: From Demonstrations to Deployment: Self-Evolving Embodied Intelligence in the Real World - Robotics Research at Sydney University",
+    "url": "https://robotics.sydney.edu.au/acfr-seminar-series-from-demonstrations-to-deployment-self-evolving-embodied-intelligence-in-the-real-world",
+    "snippet": "- PhD Research Projects at ACFR\n  - Open Positions\n- Software and datasets\nSearch\n\nThe University of Sydney  - Home\n- Home\n- What’s new\n  - Seminars\n  - Outcomes, Events, and Awards\n- Events\n- Our research\n  - Agricultural Robotics\n  - Forestry Robotics\n  - Intelligent Transporta",
+    "university": "Sydney",
+    "supervisor": "Professor Ting Cao",
+    "slug": "phd-acfr-seminar-series-from-demonstrations-to-deployment-self-e",
+    "found_date": "2026-12-20",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Computing & AI",
+    "excerpt": "Where : This seminar will be presented at the ACFR seminar area, J04, Level 2 (Rose St Building) and partially online via Zoom. RSVP Robots can learn from large datasets and human demonstrations, yet often struggle when real-world conditions differ from their training data. This talk explores another scaling dimension: embodied self-evolution, in which robots continue to learn through interaction…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-20",
+    "detail_source": "page"
   }
 ]
