@@ -1182,5 +1182,53 @@
     "eligibility": "unknown",
     "enriched": "2026-12-22",
     "detail_source": "page"
+  },
+  {
+    "title": "Health Education Action Lab - Monash Education",
+    "url": "https://www.monash.edu/education/research/heal",
+    "snippet": "# Health Education Action Lab\n## About the Lab\nOur goal is simple: to create accessible, credible and future‑focused health education that supports agency, equity and meaningful change.\n\n## Our Team\n\n### Interested in being supervised on a research degree by members of this lab?\n",
+    "university": "Monash",
+    "supervisor": "Professor Deana Leahy",
+    "slug": "masters-health-education-action-lab-monash-education",
+    "found_date": "2026-12-24",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Health & Medicine",
+    "excerpt": "HEAL brings together educators, researchers, young people, communities and policy partners to rethink how we teach, learn and act on health. Our work spans the many dimensions of health from the built environment and planetary health to relationships, food systems, mental health and the social and commercial determinants shaping everyday life. Our goal is simple: to create accessible, credible and…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-24",
+    "detail_source": "page"
+  },
+  {
+    "title": "Circular and Sustainable Valorisation of Plant Protein Processing By-Products – CSIRO Industry PhD Program opportunities",
+    "url": "https://research.csiro.au/iphd-opportunities/circular-and-sustainable-valorisation-of-plant-protein-processing-by-products",
+    "snippet": "# Circular and Sustainable Valorisation of Plant Protein Processing By-Products\nThe project will investigate ingredients derived from wet protein extraction, dry fractionation, and minimally processed plant flours with novel technologies as alternatives to chemically modified sta",
+    "university": "CSIRO",
+    "supervisor": null,
+    "slug": "masters-circular-and-sustainable-valorisation-of-plant-protein-proce",
+    "found_date": "2026-12-24",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Environment & Climate",
+    "excerpt": "The global shift towards plant-based foods has led to rapid growth in plant protein processing, generating substantial quantities of starch- and fibre-rich side streams that remain underutilised. This industry-linked iPhD project aims to develop sustainable strategies to valorise these fractions for application in food products, including canned foods, dry soups, sauces, mayo and infant nutrition products. The project will investigate…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-24",
+    "detail_source": "page"
+  },
+  {
+    "title": "Resilient cloud-edge energy management system architectures: Foundational methodologies for cyber-resilient learning and privacy-preserving analytics for distri",
+    "url": "https://research.csiro.au/iphd-opportunities/resilient-cloud-edge-energy-management-system-architectures-foundational-methodologies-for-cyber-resilient-learning-and-privacy-preserving-analytics-for-distributed-energy-markets",
+    "snippet": "# Resilient cloud-edge energy management system architectures: Foundational methodologies for cyber-resilient learning and privacy-preserving analytics for distributed energy markets\n\nProject overview\n\nProject title\n\nResilient cloud-edge energy management system architectures: Fo",
+    "university": "CSIRO",
+    "supervisor": null,
+    "slug": "masters-resilient-cloud-edge-energy-management-system-architectures",
+    "found_date": "2026-12-24",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Environment & Climate",
+    "excerpt": "Resilient cloud-edge energy management system architectures: Foundational methodologies for cyber-resilient learning and privacy-preserving analytics for distributed energy markets Resilient cloud-edge energy management system architectures: Foundational methodologies for cyber-resilient learning and privacy-preserving analytics for distributed energy markets. This project addresses the critical security and privacy vulnerabilities in Distributed Energy Resources (DER) within Australia’s National Electricity Market (NEM). As the grid decentralises,…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-24",
+    "detail_source": "page"
   }
 ]
