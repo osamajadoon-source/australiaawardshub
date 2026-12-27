@@ -1246,5 +1246,21 @@
     "eligibility": "unknown",
     "enriched": "2026-12-25",
     "detail_source": "page"
+  },
+  {
+    "title": "Fast, Detailed, Field-Scale 3D Reconstruction of Cotton for Variety Characterisation and Off-Type Detection – CSIRO Industry PhD Program opportunities",
+    "url": "https://research.csiro.au/iphd-opportunities/fast-detailed-field-scale-3d-reconstruction-of-cotton-for-variety-characterisation-and-off-type-detection",
+    "snippet": "# Fast, Detailed, Field-Scale 3D Reconstruction of Cotton for Variety Characterisation and Off-Type Detection\nIndustry\n|  |  |\n|---|---|\n| Name of industry supervisor | Damian Edwards |\n| Name of organisation | Cotton Seed Distributors Ltd |\n| Email address | dedwards@csd.net.au ",
+    "university": "CSIRO",
+    "supervisor": null,
+    "slug": "masters-fast-detailed-field-scale-3d-reconstruction-of-cotton-for-va",
+    "found_date": "2026-12-27",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Computing & AI",
+    "excerpt": "How do you capture the fine 3D architecture of a cotton plant across an entire breeding trial, quickly enough to be practical? No current method delivers all three at once: speed, scale, and organ-level detail. This PhD sets out to build one. You will develop a novel reconstruction framework that fuses classical geometric computer vision with modern AI-based feedforward methods,…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-27",
+    "detail_source": "page"
   }
 ]
