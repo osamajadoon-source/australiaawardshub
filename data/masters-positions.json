@@ -1310,5 +1310,21 @@
     "eligibility": "unknown",
     "enriched": "2026-12-29",
     "detail_source": "page"
+  },
+  {
+    "title": "La Trobe AI Institute | La Trobe University",
+    "url": "https://www.latrobe.edu.au/ai",
+    "snippet": "# La Trobe AI Institute\n## Eagleworks Innovation Centre\nAt Eagleworks, we don’t just imagine the future – we build it. Joining researchers and entrepreneurial students with industry and start-ups to turn ideas into AI-driven innovations.\n\nFind out more\n\n## La Trobe AI Courses\n\n##",
+    "university": "La Trobe",
+    "supervisor": null,
+    "slug": "masters-la-trobe-ai-institute-la-trobe-university",
+    "found_date": "2026-12-31",
+    "closing_date": null,
+    "stipend": null,
+    "field": "Computing & AI",
+    "excerpt": "At La Trobe University, Artificial Intelligence (AI) is tackling global challenges head-on through accelerating medical breakthroughs, protecting reefs, transforming farms, powering the shift to net zero and equipping our people and partners to turn responsible innovation into real-world change. Our collaborations focus on integrating AI into the curriculum, developing specialised research centres and establishing AI-driven innovation labs and facilities at…",
+    "eligibility": "unknown",
+    "enriched": "2026-12-31",
+    "detail_source": "page"
   }
 ]
